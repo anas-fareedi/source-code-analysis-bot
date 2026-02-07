@@ -1,0 +1,13 @@
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-huggingface
+langchain-chroma
+langchain-text-splitters
+chromadb
+flask
+GitPython
+python-dotenv
+sentence-transformers
+langchain-huggingface
